@@ -4,7 +4,7 @@ import React from "react";
 import { DiJavascript, DiRedis } from "react-icons/di";
 import { FaAws, FaDocker, FaJava, FaLaravel, FaNodeJs, FaPhp, FaPython, FaReact, FaVuejs } from "react-icons/fa";
 import { RiAngularjsLine, RiNextjsLine, RiTailwindCssFill } from "react-icons/ri";
-import { SiNestjs, SiNuxt, SiFastify, SiFastapi, SiDjango, SiMongodb, SiPostgresql, SiTerraform, SiLangchain, SiTensorflow, SiPytorch, SiKubernetes, SiReactnative, SiFlutter, SiAndroid, SiIos, SiOpenai, SiGooglecloud } from "react-icons/si";
+import { SiNestjs, SiNuxt, SiFastify, SiFastapi, SiDjango, SiMongodb, SiPostgresql, SiTerraform, SiLangchain, SiTensorflow, SiPytorch, SiKubernetes, SiFlutter, SiAndroid, SiIos, SiOpenai, SiGooglecloud } from "react-icons/si";
 import { BiLogoSpringBoot } from "react-icons/bi";
 import { GrMysql } from "react-icons/gr";
 import { VscAzure } from "react-icons/vsc";
